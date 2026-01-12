@@ -1,0 +1,5 @@
+print("i enjoy codingal lessons.")
+print(223)
+print("hello python \n")
+print("hello lasangna", 67)
+print("welcome to, ", end= "*")
